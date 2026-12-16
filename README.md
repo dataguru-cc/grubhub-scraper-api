@@ -68,110 +68,208 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "restaurant_id": "1234567890",
-  "name": "string",
-  "url": "https://example.com/...",
-  "brand_name": "string",
+  "restaurant_id": "1090397",
+  "name": "Joe's Pizza (The Greenwich Village Institution)",
+  "url": "https://www.grubhub.com/restaurant/joes-pizza-the-greenwich-village-institution-124-fulton-st-new-york/1090397",
+  "brand_name": "Joe's Pizza Montauk Hwy",
   "cuisines": [
-    "string"
+    "Italian",
+    "Lunch",
+    "Must Try",
+    "Pizza"
   ],
-  "rating": 0.0,
-  "rating_count": 0,
+  "rating": 4.9,
+  "rating_count": 4867,
   "rating_facets": [
     {
-      "name": "string",
-      "positive_percent": 0.0,
-      "responses": 0
+      "name": "Delivery Speed",
+      "positive_percent": 96.1,
+      "responses": 2900
+    },
+    {
+      "name": "Order Accuracy",
+      "positive_percent": 96.3,
+      "responses": 3919
+    },
+    {
+      "name": "Food Quality",
+      "positive_percent": 93.8,
+      "responses": 3877
     }
   ],
-  "price_level": 0,
+  "price_level": 3,
   "address": {
-    "full": "string",
-    "street": "string",
-    "city": "string",
-    "state": "string",
-    "postal_code": "string",
-    "country": "string"
+    "full": "124 Fulton St, New York, NY 10038",
+    "street": "124 Fulton St",
+    "city": "New York",
+    "state": "NY",
+    "postal_code": "10038",
+    "country": "USA"
   },
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "phone": "string",
-  "time_zone": "string",
+  "latitude": 40.7100563,
+  "longitude": -74.00765229,
+  "phone": "+1 555-0100",
+  "time_zone": "America/New_York",
   "open_now": false,
   "open_for_delivery": false,
   "open_for_pickup": false,
-  "offers_delivery": false,
-  "offers_pickup": false,
+  "offers_delivery": true,
+  "offers_pickup": true,
   "delivery_hours": [
     {
-      "day": "string",
-      "open": "string",
-      "close": "string"
+      "day": "Monday",
+      "open": "10:00",
+      "close": "03:15"
+    },
+    {
+      "day": "Tuesday",
+      "open": "10:00",
+      "close": "03:15"
+    },
+    {
+      "day": "Wednesday",
+      "open": "10:00",
+      "close": "03:15"
     }
   ],
   "pickup_hours": [
     {
-      "day": "string",
-      "open": "string",
-      "close": "string"
+      "day": "Monday",
+      "open": "10:00",
+      "close": "02:05"
+    },
+    {
+      "day": "Tuesday",
+      "open": "10:00",
+      "close": "02:05"
+    },
+    {
+      "day": "Wednesday",
+      "open": "10:00",
+      "close": "02:05"
     }
   ],
   "delivery_time_minutes": {
-    "min": 0,
-    "max": 0
+    "min": 30,
+    "max": 40
   },
   "pickup_time_minutes": {
-    "min": 0,
-    "max": 0
+    "min": 15,
+    "max": 25
   },
-  "delivery_fee": 0.0,
+  "delivery_fee": 2.99,
   "order_minimum": 0.0,
-  "sales_tax_percent": 0.0,
+  "sales_tax_percent": 8.875,
   "accepts_cash": false,
-  "accepts_credit_card": false,
-  "grubhub_plus": false,
+  "accepts_credit_card": true,
+  "grubhub_plus": true,
   "is_new": false,
   "alcohol_available": false,
-  "logo": "string",
+  "logo": "https://res.cloudinary.com/grubhub/image/upload/v1503441791/daeprlnq7zadujabmmtx.png",
   "images": [
-    "string"
+    "https://media-cdn.grubhub.com/image/upload/daeprlnq7zadujabmmtx.png",
+    "https://media-cdn.grubhub.com/image/upload/cubuwh4snp9k5vvdu1fi.png",
+    "https://media-cdn.grubhub.com/image/upload/w0hnyhyiojn5r8txdwjf.jpg"
   ],
-  "menu_item_count": 0,
+  "menu_item_count": 18,
   "menu": [
     {
-      "category_id": "1234567890",
-      "name": "string",
-      "description": "string",
+      "category_id": "5019731",
+      "name": "Pies",
+      "description": "",
       "items": [
         {
-          "item_id": "1234567890",
-          "name": "string",
-          "description": "string",
-          "price": 0.0,
-          "max_price": 0.0,
+          "item_id": "44928574",
+          "name": "Plain Cheese Pie with Half Topping",
+          "description": "Includes one half topping.",
+          "price": 30.0,
+          "max_price": 82.0,
+          "currency": "USD",
+          "popular": true,
+          "available": true,
+          "image": "https://media-cdn.grubhub.com/image/upload/lhvltgtqc4e4xeqezhel.jpg"
+        },
+        {
+          "item_id": "43088592",
+          "name": "Fresh Mozzarella Pie",
+          "description": "8 slices.",
+          "price": 32.0,
+          "max_price": 58.0,
           "currency": "USD",
           "popular": false,
-          "available": false,
-          "image": "string"
+          "available": true,
+          "image": "https://media-cdn.grubhub.com/image/upload/tjufyp6psacgjgrmxr2v.jpg"
+        }
+      ]
+    },
+    {
+      "category_id": "5019733",
+      "name": "Drinks",
+      "description": "",
+      "items": [
+        {
+          "item_id": "43088605",
+          "name": "20 oz. Soda",
+          "description": "",
+          "price": 3.5,
+          "max_price": null,
+          "currency": "USD",
+          "popular": false,
+          "available": true,
+          "image": ""
+        },
+        {
+          "item_id": "43088608",
+          "name": "Snapple",
+          "description": "",
+          "price": 3.5,
+          "max_price": null,
+          "currency": "USD",
+          "popular": false,
+          "available": true,
+          "image": ""
         }
       ]
     }
   ],
-  "review_count": 0,
+  "review_count": 96,
   "reviews": [
     {
-      "review_id": "1234567890",
-      "author": "string",
-      "rating": 0,
-      "date": "2026-01-01T12:00:00Z",
-      "text": "string",
+      "review_id": "87d59ca2-d605-11f1-9ca3-bb982bbb4285",
+      "author": "Caio",
+      "rating": 1,
+      "date": "2026-11-01T15:04:26Z",
+      "text": "It took 3 hours to deliver…",
       "items_ordered": [
-        "string"
+        "Plain Cheese Pie with 2 Toppings",
+        "Plain Cheese Pie With 3 Toppings"
       ],
-      "reviewer_review_count": 0
+      "reviewer_review_count": 5
+    },
+    {
+      "review_id": "4eb56710-bf31-11f1-a711-c91d40d844ab",
+      "author": "Joel",
+      "rating": 1,
+      "date": "2026-10-03T13:49:52Z",
+      "text": "Very disappointing the pepperoni were brown and not baked well and the pizza didn’t taste very good. I was quite surprised since Joe’s has such a good reputation.",
+      "items_ordered": [
+        "Plain Cheese Pie with 1 Topping"
+      ],
+      "reviewer_review_count": 4
+    },
+    {
+      "review_id": "fbd0b0a0-aea9-11f1-b0a1-3d7ea6a91abf",
+      "author": "Perry",
+      "rating": 5,
+      "date": "2026-09-12T13:00:52Z",
+      "text": "Best pizza in the hood",
+      "items_ordered": [
+        "Plain Cheese Pie With 3 Toppings"
+      ],
+      "reviewer_review_count": 11
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 0.84,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
@@ -219,63 +317,184 @@ Values are type placeholders from the API's published schema, not real data.
 
 ```json
 {
-  "location": "string",
-  "latitude": 0.0,
-  "longitude": 0.0,
-  "query": "string",
+  "location": "New York, NY",
+  "latitude": 40.71277618,
+  "longitude": -74.00597382,
+  "query": "pizza",
   "order_method": "delivery",
-  "total_results": 0,
-  "count": 0,
+  "total_results": 67,
+  "count": 20,
   "restaurants": [
     {
-      "position": 0,
-      "restaurant_id": "1234567890",
-      "name": "string",
-      "url": "https://example.com/...",
-      "rating": 0.0,
-      "rating_count": 0,
-      "price_level": 0,
+      "restaurant_id": "8185328",
+      "name": "Famous Calabria Pizza",
+      "url": "https://www.grubhub.com/restaurant/famous-calabria-pizza-27-saint-james-pl-new-york/8185328",
+      "rating": 5.0,
+      "rating_count": 1360,
+      "price_level": 3,
       "cuisines": [
-        "string"
+        "Pizza",
+        "Breakfast",
+        "Pasta",
+        "Salads",
+        "Sandwiches"
       ],
-      "description": "string",
+      "description": "",
       "address": {
-        "street": "string",
-        "city": "string",
-        "state": "string",
-        "postal_code": "string"
+        "street": "27 Saint James Pl",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10038"
       },
-      "latitude": 0.0,
-      "longitude": 0.0,
-      "phone": "string",
-      "distance_miles": 0.0,
+      "latitude": 40.7119522,
+      "longitude": -73.99932099,
+      "phone": "+1 555-0100",
+      "distance_miles": 0.35,
       "delivery_time_minutes": {
-        "min": 0,
-        "max": 0
+        "min": 45,
+        "max": 55
       },
-      "pickup_time_minutes": 0,
+      "pickup_time_minutes": 10,
       "delivery_fee": 0.0,
-      "delivery_minimum": 0.0,
-      "offers_delivery": false,
-      "offers_pickup": false,
+      "delivery_minimum": 20.0,
+      "offers_delivery": true,
+      "offers_pickup": true,
+      "open_now": true,
+      "next_open_at": "",
+      "next_closed_at": "2026-12-16T01:30:00.000Z",
+      "grubhub_plus": true,
+      "coupons_available": false,
+      "rating_facets": [
+        {
+          "name": "Delivery Speed",
+          "positive_percent": 95.9,
+          "responses": 832
+        },
+        {
+          "name": "Order Accuracy",
+          "positive_percent": 96.2,
+          "responses": 1132
+        }
+      ],
+      "logo": "https://media-cdn.grubhub.com/image/upload/v1768249308/x9o5x754onjypksyssox.png",
+      "image": "https://res.cloudinary.com/grubhub/image/upload/wwz7pyd081rgkkggytbb.jpg",
+      "time_zone": "America/New_York",
+      "position": 1
+    },
+    {
+      "restaurant_id": "4796544",
+      "name": "Ledo Pizza",
+      "url": "https://www.grubhub.com/restaurant/ledo-pizza-243-west-38th-street-new-york/4796544",
+      "rating": 4.16,
+      "rating_count": 348,
+      "price_level": 3,
+      "cuisines": [
+        "Pizza",
+        "Bowls",
+        "Hamburgers",
+        "Salads",
+        "Subs"
+      ],
+      "description": "",
+      "address": {
+        "street": "243 West 38th Street",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10018"
+      },
+      "latitude": 40.75429153,
+      "longitude": -73.99023438,
+      "phone": "+1 555-0100",
+      "distance_miles": 2.98,
+      "delivery_time_minutes": {
+        "min": 34,
+        "max": 49
+      },
+      "pickup_time_minutes": 10,
+      "delivery_fee": 0.0,
+      "delivery_minimum": 10.0,
+      "offers_delivery": true,
+      "offers_pickup": true,
       "open_now": false,
-      "next_open_at": "2026-01-01T12:00:00Z",
-      "next_closed_at": "2026-01-01T12:00:00Z",
+      "next_open_at": "2026-12-15T15:00:00.000Z",
+      "next_closed_at": "",
       "grubhub_plus": false,
       "coupons_available": false,
       "rating_facets": [
         {
-          "name": "string",
-          "positive_percent": 0.0,
-          "responses": 0
+          "name": "Delivery Speed",
+          "positive_percent": 91.0,
+          "responses": 122
+        },
+        {
+          "name": "Order Accuracy",
+          "positive_percent": 96.3,
+          "responses": 191
         }
       ],
-      "logo": "string",
-      "image": "string",
-      "time_zone": "string"
+      "logo": "https://media-cdn.grubhub.com/image/upload/v1665044586/pjaqzgsbv0gzq5glv7fx.png",
+      "image": "https://res.cloudinary.com/grubhub/image/upload/fzdajcybjgauh5gqoeah.jpg",
+      "time_zone": "America/New_York",
+      "position": 3
+    },
+    {
+      "restaurant_id": "2151287",
+      "name": "Eataly NYC Downtown",
+      "url": "https://www.grubhub.com/restaurant/eataly-nyc-downtown-101-liberty-st-floor-3-new-york/2151287",
+      "rating": 4.74,
+      "rating_count": 576,
+      "price_level": 3,
+      "cuisines": [
+        "Pizza",
+        "Italian",
+        "Dessert",
+        "Pasta",
+        "Salads"
+      ],
+      "description": "",
+      "address": {
+        "street": "101 Liberty St Floor 3",
+        "city": "New York",
+        "state": "NY",
+        "postal_code": "10006"
+      },
+      "latitude": 40.71006393,
+      "longitude": -74.01197815,
+      "phone": "+1 555-0100",
+      "distance_miles": 0.37,
+      "delivery_time_minutes": {
+        "min": 24,
+        "max": 39
+      },
+      "pickup_time_minutes": 15,
+      "delivery_fee": 0.0,
+      "delivery_minimum": 0.0,
+      "offers_delivery": true,
+      "offers_pickup": true,
+      "open_now": true,
+      "next_open_at": "",
+      "next_closed_at": "2026-12-16T02:15:00.000Z",
+      "grubhub_plus": true,
+      "coupons_available": false,
+      "rating_facets": [
+        {
+          "name": "Delivery Speed",
+          "positive_percent": 89.7,
+          "responses": 272
+        },
+        {
+          "name": "Order Accuracy",
+          "positive_percent": 90.6,
+          "responses": 457
+        }
+      ],
+      "logo": "https://media-cdn.grubhub.com/image/upload/v1589398910/i8iojoejxfh1midth5d7.jpg",
+      "image": "https://res.cloudinary.com/grubhub/image/upload/dlrbsoppwzelghbyspf0.jpg",
+      "time_zone": "America/New_York",
+      "position": 4
     }
   ],
-  "time_taken": 0.0,
+  "time_taken": 1.32,
   "_metadata": {
     "request_id": "3f6c1a2e-8b4d-4c1e-9a7f-2d5e6b7c8d9e",
     "execution_time_ms": 842,
