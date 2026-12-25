@@ -2,14 +2,14 @@
 
 Scrape Grubhub with a JSON API. This repo has working Python examples for DataGuru's Grubhub scraper APIs: Grubhub Restaurant Details and Grubhub Restaurant Search.
 
-[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0012 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
+[DataGuru](https://dataguru.cc) runs the scraping, proxies, retries and parsing, and returns clean JSON. You pay only for successful requests, from $0.0006 per request, out of a prepaid balance: no subscription. New accounts get $1.00 of free credit.
 
 ## Grubhub APIs
 
 | API | What it returns | Price | Page |
 | --- | --- | --- | --- |
-| [Grubhub Restaurant Details](#grubhub-restaurant-details) | Get a Grubhub restaurant from its URL, including cuisines, rating and rating breakdown, price level, address and coordinates, phone, delivery and pickup hours, fees and order minimum, the full menu with prices and photos, and recent customer reviews. | $0.0022 | [https://dataguru.cc/apis/grubhub-restaurant-details/](https://dataguru.cc/apis/grubhub-restaurant-details/) |
-| [Grubhub Restaurant Search](#grubhub-restaurant-search) | Find Grubhub restaurants delivering to (or offering pickup near) a US address or coordinates, optionally for a cuisine, dish or name, with ratings, price level, cuisines, address, coordinates, distance, delivery time, fees and order minimum. | $0.0012 | [https://dataguru.cc/apis/grubhub-restaurant-search/](https://dataguru.cc/apis/grubhub-restaurant-search/) |
+| [Grubhub Restaurant Details](#grubhub-restaurant-details) | Get a Grubhub restaurant from its URL, including cuisines, rating and rating breakdown, price level, address and coordinates, phone, delivery and pickup hours, fees and order minimum, the full menu with prices and photos, and recent customer reviews. | $0.0006 | [https://dataguru.cc/apis/grubhub-restaurant-details/](https://dataguru.cc/apis/grubhub-restaurant-details/) |
+| [Grubhub Restaurant Search](#grubhub-restaurant-search) | Find Grubhub restaurants delivering to (or offering pickup near) a US address or coordinates, optionally for a cuisine, dish or name, with ratings, price level, cuisines, address, coordinates, distance, delivery time, fees and order minimum. | $0.0006 | [https://dataguru.cc/apis/grubhub-restaurant-search/](https://dataguru.cc/apis/grubhub-restaurant-search/) |
 
 ## Quick start
 
@@ -44,7 +44,7 @@ All requests use the header `Authorization: Api-Key YOUR_API_KEY`. Errors return
 Get a Grubhub restaurant from its URL, including cuisines, rating and rating breakdown, price level, address and coordinates, phone, delivery and pickup hours, fees and order minimum, the full menu with prices and photos, and recent customer reviews.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/grubhub/restaurants/details`
-- Price: $0.0022 per successful request ($2.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/grubhub-restaurant-details/
 - Documentation: https://dataguru.cc/documentation/grubhub-restaurant-details/
@@ -288,7 +288,7 @@ Values are type placeholders from the API's published schema, not real data.
 Find Grubhub restaurants delivering to (or offering pickup near) a US address or coordinates, optionally for a cuisine, dish or name, with ratings, price level, cuisines, address, coordinates, distance, delivery time, fees and order minimum.
 
 - Endpoint: `POST https://api.dataguru.cc/api/v1/grubhub/restaurants/search`
-- Price: $0.0012 per successful request ($1.20 per 1,000)
+- Price: $0.0006 per successful request ($0.60 per 1,000)
 - Rate limit: 60 requests/minute
 - Page and live playground: https://dataguru.cc/apis/grubhub-restaurant-search/
 - Documentation: https://dataguru.cc/documentation/grubhub-restaurant-search/

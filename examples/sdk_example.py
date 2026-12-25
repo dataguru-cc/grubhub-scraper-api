@@ -1,8 +1,8 @@
 """Grubhub scraper API: DataGuru Python SDK example.
 
 Runs DataGuru's Grubhub APIs and prints the JSON they return:
-  - Grubhub Restaurant Details: $0.0022 per successful request ($2.20 per 1,000)
-  - Grubhub Restaurant Search: $0.0012 per successful request ($1.20 per 1,000)
+  - Grubhub Restaurant Details: $0.0006 per successful request ($0.60 per 1,000)
+  - Grubhub Restaurant Search: $0.0006 per successful request ($0.60 per 1,000)
 
 Setup:
     pip install -r requirements.txt
